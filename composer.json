@@ -12,14 +12,14 @@
     "homepage": "https://github.com/chargebee/chargebee-php",
     "require": {
         "php": ">=8.1.0",
-        "guzzlehttp/guzzle": ">=7",
         "php-http/discovery": "^1.0",
         "psr/http-client": "^1.0",
         "psr/http-factory": "^1.0"
     },
     "suggest": {
         "psr/http-client-implementation": "Any PSR-18 HTTP client (e.g. symfony/http-client) — in a future major version Guzzle will become optional.",
-        "psr/http-factory-implementation": "Any PSR-17 factory (e.g. nyholm/psr7) — required if you inject a PSR-18 client without PSR-17 factories and Guzzle is not installed."
+        "psr/http-factory-implementation": "Any PSR-17 factory (e.g. nyholm/psr7) — required if you inject a PSR-18 client without PSR-17 factories and Guzzle is not installed.",
+        "guzzlehttp/guzzle": "Default HTTP Client"
     },
     "autoload": {
         "psr-4": {
